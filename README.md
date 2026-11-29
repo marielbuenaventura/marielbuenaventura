@@ -2,17 +2,18 @@
 
 **Founder, Islas Tech · Finance & Operations Professional · Toronto, Canada · working globally**
 
-20+ years in finance, accounting and operations: internal audit, SAP FI/CO, banking and real estate accounting. Eight years co-running iSLAS Filipino BBQ & Bar in Toronto with Chef Marc Buenaventura. Now building Islas Tech, an AI co-founder for hospitality creators.
+20+ years in finance, accounting and operations: internal audit, SAP FI/CO, banking and real estate accounting. Eight years co-running iSLAS Filipino BBQ & Bar in Toronto with Chef Marc Buenaventura. Now building Islas Tech, an AI co-founder for food creators.
 
 ---
 
 ## What I'm building
 
-**[Islas Tech](https://islastech.tech)** is an AI co-founder for hospitality creators: chefs, bakers, caterers and pop-up founders. It helps them go from dream to open with less stress, less waste and more confidence.
+**[Islas Tech](https://islastech.tech): know your numbers before you sell your first plate.**
 
-- **Framework:** DESIGN → BUILD → LAUNCH → SCALE
-- **Stage:** BUILD, prototyping a Design-to-Scale planner and an event quote tool
-- **Next:** Expand North Star 2026, Dubai (Dec 8–10), Canadian Pavilion
+Islas Tech is an AI co-founder for food creators: home bakers, caterers, chefs and pop-up founders. **[Islas Market](https://www.islasmarket.com)** brings food creators to the right markets, sponsors and suppliers, and Islas Tech powers it. The free way in is the cost calculator and event quote tool at [islastech.tech/try](https://islastech.tech/try).
+
+- **Stage:** BUILD (DESIGN → BUILD → LAUNCH → SCALE)
+- **Next:** first demo at Expand North Star, Dubai, Dec 8–10, 2026 · Canadian Pavilion, Hall 44, Stand H44-C15
 
 ---
 
@@ -20,7 +21,8 @@
 
 | | |
 |---|---|
-| [islastech.tech](https://islastech.tech) | Islas Tech: AI co-founder for hospitality creators |
+| [islasmarket.com](https://www.islasmarket.com) | Islas Market: brings food creators to the right markets, sponsors and suppliers |
+| [islastech.tech](https://islastech.tech/try) | Free cost calculator and event quote tool for food creators (islastech.tech/try) |
 | [islasto.com](https://islasto.com) | The Islas Hospitality Group: Filipino events and kamayan dinners (coming soon) |
 | [marcbuen.com](https://marcbuen.com) | Chef Marc Buenaventura |
 
