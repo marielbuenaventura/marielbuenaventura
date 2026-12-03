@@ -2,7 +2,7 @@
 
 **Founder, Islas Tech · Finance & Operations Professional · Toronto, Canada · working globally**
 
-20+ years in finance and operations, including budgeting, forecasting, internal audit and SAP FI/CO. Eight years co-running iSLAS Filipino BBQ & Bar in Toronto with Chef Marc Buenaventura (2017–2025). Now building Islas Tech: a simple phone app that shows small food businesses what each dish really costs and how much they made today.
+20+ years in finance and operations, including budgeting, forecasting, internal audit and SAP FI/CO. Eight years co-running iSLAS Filipino BBQ & Bar in Toronto with my husband, a chef (2017–2025). Now building Islas Tech: a simple phone app that shows small food businesses what each dish really costs and how much they made today.
 
 ---
 
@@ -12,7 +12,7 @@
 
 For home bakers, caterers, chefs and pop-up and market vendors. **[The Islas Tech app](https://islastech.tech/app)** is free to start, no sign-up: menu costing, Today, quotes and a money book, on your phone (early version). **[Islas Market](https://www.islasmarket.com)** brings food creators to the right markets, sponsors and suppliers, and Islas Tech powers it.
 
-- **Company stage:** BUILD. Chef Marc Buenaventura is our chef and first tester.
+- **Company stage:** BUILD. Early version, no customers yet.
 - **Plans grow with you:** Create (free) → Build → Launch → Scale
 - **Next:** first demo at Expand North Star, Dubai, Dec 8–10, 2026 · Canadian Pavilion, Hall 44, Stand H44-C15
 
@@ -24,7 +24,6 @@ For home bakers, caterers, chefs and pop-up and market vendors. **[The Islas Tec
 |---|---|
 | [islasmarket.com](https://www.islasmarket.com) | Islas Market: brings food creators to the right markets, sponsors and suppliers |
 | [islastech.tech](https://islastech.tech/app) | The Islas Tech app: free to start, see what each dish costs and how much you made today |
-| [marcbuen.com](https://marcbuen.com) | Chef Marc Buenaventura |
 
 ---
 
