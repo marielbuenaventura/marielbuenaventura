@@ -2,19 +2,19 @@
 
 **Founder, Islas Tech · Finance & Operations Professional · Toronto, Canada · working globally**
 
-20+ years in finance and operations, including budgeting, forecasting, internal audit and SAP FI/CO. Eight years co-running iSLAS Filipino BBQ & Bar in Toronto with my husband, a chef (2017–2025). Now building Islas Tech: a simple phone app that shows small food businesses what each dish really costs and how much they made today.
+20+ years in finance and operations, including budgeting, forecasting, internal audit and SAP FI/CO. Eight years co-running iSLAS Filipino BBQ & Bar in Toronto with my husband, a chef (2017–2025). Now building Islas Tech: a simple phone app for small food businesses in Toronto. Snap your menu, get a website preview, then run pickup orders, the menu board and dish costs from the same menu.
 
 ---
 
 ## What I'm building
 
-**[Islas Tech](https://islastech.tech): know your numbers before you sell your first plate.**
+**[Islas Tech](https://islastech.tech): snap your menu, your website appears.**
 
-For home bakers, caterers, chefs and pop-up and market vendors. **[The Islas Tech app](https://islastech.tech/app)** is free to start, no sign-up: menu costing, Today, quotes and a money book, on your phone (early version). **[Islas Market](https://www.islasmarket.com)** brings food creators to the right markets, sponsors and suppliers, and Islas Tech powers it.
+For restaurants, takeout spots, cafés, bakeries and food shops. **[Make a free website preview](https://islastech.tech/app/?preview=1)** from your menu, private on your phone. Going live adds pickup orders, a TV menu board, a printed menu and dish costing (early version). **[Islas Market](https://www.islasmarket.com)** brings food creators to the right markets, sponsors and suppliers, and Islas Tech powers it.
 
 - **Company stage:** BUILD. Early version, no customers yet.
-- **Plans grow with you:** Create (free) → Build → Launch → Scale
-- **Next:** first demo at Expand North Star, Dubai, Dec 8–10, 2026 · Canadian Pavilion, Hall 44, Stand H44-C15
+- **Plans grow with you:** Create (free preview) → Build (CA$39 a month, live website) → Launch → Scale
+- **Now:** meeting small food businesses in Scarborough and across Toronto
 
 ---
 
@@ -23,7 +23,7 @@ For home bakers, caterers, chefs and pop-up and market vendors. **[The Islas Tec
 | | |
 |---|---|
 | [islasmarket.com](https://www.islasmarket.com) | Islas Market: brings food creators to the right markets, sponsors and suppliers |
-| [islastech.tech](https://islastech.tech/app) | The Islas Tech app: free to start, see what each dish costs and how much you made today |
+| [islastech.tech](https://islastech.tech) | The Islas Tech app: snap your menu, get a free website preview, then orders, menu board and dish costs |
 
 ---
 
